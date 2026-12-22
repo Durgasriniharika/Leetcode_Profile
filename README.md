@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3451-string-compression-iii](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3451-string-compression-iii) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 ## Dynamic Programming
 |  |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3227-find-missing-and-repeated-values](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3227-find-missing-and-repeated-values) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
 | [3656-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3656-minimum-number-of-operations-to-make-elements-in-array-distinct) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2646-kth-largest-sum-in-a-binary-tree](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/2646-kth-largest-sum-in-a-binary-tree) |
 | [3291-find-if-array-can-be-sorted](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3291-find-if-array-can-be-sorted) |
 | [3321-type-of-triangle](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3321-type-of-triangle) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3764-maximum-sum-with-at-most-k-elements](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3764-maximum-sum-with-at-most-k-elements) |
 ## Binary Tree
 |  |
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2704-maximum-difference-by-remapping-a-digit](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/2704-maximum-difference-by-remapping-a-digit) |
 | [2716-prime-subtraction-operation](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/2716-prime-subtraction-operation) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3764-maximum-sum-with-at-most-k-elements](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3764-maximum-sum-with-at-most-k-elements) |
 ## Binary Search
 |  |
@@ -462,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2308-divide-array-into-equal-pairs](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/2308-divide-array-into-equal-pairs) |
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 ## Brainteaser
 |  |
