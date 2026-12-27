@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3321-type-of-triangle](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3321-type-of-triangle) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
+| [3894-traffic-signal-color](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2692-take-gifts-from-the-richest-pile](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
+| [3894-traffic-signal-color](https://github.com/Durgasriniharika/Leetcode_Profile/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
